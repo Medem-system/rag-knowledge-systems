@@ -1,11 +1,16 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/em-lockup.png">
+  <img src="docs/em-lockup-light.png" alt="Elen Medem" width="270">
+</picture>
+
 # Intelligent Knowledge Systems
 ## RAG Architecture & AI Evaluation
 
-**Elen Medem · Independent AI-assisted demonstration**
+**Independent AI-assisted demonstration**
 
 An employee asks how long to keep inspection photographs. Two current handbook sections give different answers. This local assistant returns both passages and opens a review. For an ordinary question, it generates a cited answer from the current handbook for the selected branch.
 
-[Explore the recorded queries](docs/evidence-desk.html) · [Read the architecture](docs/architecture.md) · [Inspect evaluation results](docs/evaluation.md) · [Presentation (PDF)](presentation/Intelligent-Knowledge-Systems.pdf) · [Editable slides](presentation/Intelligent-Knowledge-Systems.pptx)
+[Explore the recorded queries](docs/evidence-desk.html) · [Read the architecture](docs/architecture.md) · [Inspect evaluation results](docs/evaluation.md) · [Presentation (PDF)](https://cdn.jsdelivr.net/gh/Medem-system/rag-knowledge-systems@v1.1/presentation/Intelligent-Knowledge-Systems.pdf) · [Editable slides](presentation/Intelligent-Knowledge-Systems.pptx)
 
 ![Recorded evidence desk showing a question, cited passages and the graph trace.](docs/evidence-desk.png)
 
