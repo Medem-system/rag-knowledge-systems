@@ -46,3 +46,5 @@ The first answer quotes **fourteen calendar days** and identifies the section in
 Elen commissioned a new synthetic-document demonstration, specified the required failure cases and reserved architecture and result acceptance for joint review. Codex selected and integrated the stack, implemented the system and ran the experiments. Independent owner acceptance on unseen questions remains pending. The [owner review sheet](docs/owner-review.md) records the remaining decisions. This is a new portfolio project. It contains no production records.
 
 [Model and dependency notices](docs/third-party.md)
+
+© 2026 Elen Medem. Original portfolio materials. Third-party components retain their respective licences.
