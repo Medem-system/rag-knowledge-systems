@@ -1,0 +1,130 @@
+[
+  {
+    "scope": "atlas",
+    "doc": "loan",
+    "version": 1,
+    "file": "atlas-loan-v1.md",
+    "sections": {
+      "Loan duration": "loan_duration",
+      "Renewal deadline": "renewal_deadline"
+    },
+    "approved_text": {
+      "Loan duration": "74534ef13b7d0713ea81f6df1f32cf1512be562b0f1a2d28ba6cde824def839d",
+      "Renewal deadline": "933c1f58858325f25a4e45bfd6d98acd269a2161b53b2ce8e0b6fe7e526f45f4"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "loan",
+    "version": 2,
+    "file": "atlas-loan-v2.md",
+    "sections": {
+      "Loan duration": "loan_duration",
+      "Renewal deadline": "renewal_deadline"
+    },
+    "approved_text": {
+      "Loan duration": "6f7cdf139eb6edbb9cf33bc73290c9590c4eb1f506b0e22fdccf08d2633c99ff",
+      "Renewal deadline": "6405d8b6f2a363d943761745667d025e3819670958c93a923e60a0aff23a3882"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "dispatch",
+    "version": 1,
+    "file": "atlas-dispatch-v1.html",
+    "sections": {
+      "Loan approval": "loan_approval",
+      "Return location": "return_location"
+    },
+    "approved_text": {
+      "Loan approval": "4e081b1549183c1f5889799359387bbaa181ea125cd69cf307a6f335cd0ebda4",
+      "Return location": "7c652e8ee8c4e16832e2d4cb08eab019f2da394fe2707d679eb9ec0ca2a9fbd6"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "photo",
+    "version": 1,
+    "file": "atlas-photo-v1.md",
+    "sections": {
+      "Image retention": "image_retention"
+    },
+    "approved_text": {
+      "Image retention": "8429ee10aec1acbebb3f4682645ee2ff6507715189d3ac857b58ca6915cf5ece"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "records",
+    "version": 1,
+    "file": "atlas-records-v1.html",
+    "sections": {
+      "Image retention": "image_retention",
+      "Receipt storage": "receipt_storage"
+    },
+    "approved_text": {
+      "Image retention": "90fed65773d3b2f4b6da383cd86f455760fc1d3c361b8c946f6324101b5c5b7f",
+      "Receipt storage": "6105a711b2e940de96e780f40419afb82de6405a7e9a28742b37a22053aa6df6"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "visitors",
+    "version": 1,
+    "file": "atlas-visitors-v1.txt",
+    "sections": {
+      "Badge pickup": "badge_pickup",
+      "Badge return": "badge_return"
+    },
+    "approved_text": {
+      "Badge pickup": "d00836c0cd4aedf04d573185a895bba483254d93f39ce607a92d227e0e68a5b3",
+      "Badge return": "a31ad1f511897357ad83fb1066a7372233a96d6f9f3f178066bc59eeb05c944c"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "packing",
+    "version": 1,
+    "file": "atlas-packing-v1.txt",
+    "sections": {
+      "Packing material": "packing_material"
+    },
+    "approved_text": {
+      "Packing material": "d9ad315cf7391c09c450edf70941d639a6cc8ae6e68f8bc9e30f07c856ff4f27"
+    }
+  },
+  {
+    "scope": "atlas",
+    "doc": "draft",
+    "version": 1,
+    "file": "atlas-draft-v1.html",
+    "sections": {},
+    "approved_text": {}
+  },
+  {
+    "scope": "birch",
+    "doc": "loan",
+    "version": 1,
+    "file": "birch-loan-v1.md",
+    "sections": {
+      "Loan duration": "loan_duration",
+      "Loan approval": "loan_approval"
+    },
+    "approved_text": {
+      "Loan duration": "07bbdb4b162f8fbe5761555a441417a36bbdbb498302cb3e27984a3ed5c91972",
+      "Loan approval": "415e5b8eb6a4da5e9b957a670df4a44106bf1187cd5b0a43d5acd08bd783edf7"
+    }
+  },
+  {
+    "scope": "birch",
+    "doc": "dispatch",
+    "version": 1,
+    "file": "birch-dispatch-v1.txt",
+    "sections": {
+      "Return location": "return_location"
+    },
+    "approved_text": {
+      "Return location": "3ea452e3142bf64bfbdf0a87a4d36ad33731e9cba16c58fe087f30824daf5e7e"
+    }
+  }
+]

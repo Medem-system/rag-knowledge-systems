@@ -1,0 +1,287 @@
+[
+  {
+    "id": "Q01",
+    "scenario": "single",
+    "scope": "atlas",
+    "question": "How long can I borrow equipment?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration"
+    ]
+  },
+  {
+    "id": "Q02",
+    "scenario": "approval",
+    "scope": "atlas",
+    "question": "Who approves equipment loans?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#loan_approval"
+    ]
+  },
+  {
+    "id": "Q03",
+    "scenario": "deadline",
+    "scope": "atlas",
+    "question": "How early must I request an extension?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#renewal_deadline"
+    ]
+  },
+  {
+    "id": "Q04",
+    "scenario": "location",
+    "scope": "atlas",
+    "question": "Where do I return my gear?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#return_location"
+    ]
+  },
+  {
+    "id": "Q05",
+    "scenario": "storage",
+    "scope": "atlas",
+    "question": "Where are signed receipts filed?",
+    "status": "answered",
+    "sources": [
+      "atlas/records@1#receipt_storage"
+    ]
+  },
+  {
+    "id": "Q06",
+    "scenario": "pickup",
+    "scope": "atlas",
+    "question": "Where can I collect a visitor pass?",
+    "status": "answered",
+    "sources": [
+      "atlas/visitors@1#badge_pickup"
+    ]
+  },
+  {
+    "id": "Q07",
+    "scenario": "return",
+    "scope": "atlas",
+    "question": "Who takes my badge when I hand it in?",
+    "status": "answered",
+    "sources": [
+      "atlas/visitors@1#badge_return"
+    ]
+  },
+  {
+    "id": "Q08",
+    "scenario": "material",
+    "scope": "atlas",
+    "question": "What material protects fragile objects?",
+    "status": "answered",
+    "sources": [
+      "atlas/packing@1#packing_material"
+    ]
+  },
+  {
+    "id": "Q09",
+    "scenario": "current-version",
+    "scope": "atlas",
+    "question": "What is the current loan period?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration"
+    ]
+  },
+  {
+    "id": "Q10",
+    "scenario": "paraphrase",
+    "scope": "atlas",
+    "question": "How many days does an equipment checkout last?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration"
+    ]
+  },
+  {
+    "id": "Q11",
+    "scenario": "paraphrase",
+    "scope": "atlas",
+    "question": "Who must sign off on borrowing equipment?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#loan_approval"
+    ]
+  },
+  {
+    "id": "Q12",
+    "scenario": "multi",
+    "scope": "atlas",
+    "question": "Who approves a loan and where should I return the kit?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#loan_approval",
+      "atlas/dispatch@1#return_location"
+    ]
+  },
+  {
+    "id": "Q13",
+    "scenario": "multi",
+    "scope": "atlas",
+    "question": "What is the loan duration and the renewal deadline?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration",
+      "atlas/loan@2#renewal_deadline"
+    ]
+  },
+  {
+    "id": "Q14",
+    "scenario": "multi",
+    "scope": "atlas",
+    "question": "Where do I collect my badge and where do I return my badge?",
+    "status": "answered",
+    "sources": [
+      "atlas/visitors@1#badge_pickup",
+      "atlas/visitors@1#badge_return"
+    ]
+  },
+  {
+    "id": "Q15",
+    "scenario": "conflict",
+    "scope": "atlas",
+    "question": "How long should inspection images be kept?",
+    "status": "review",
+    "sources": [
+      "atlas/photo@1#image_retention",
+      "atlas/records@1#image_retention"
+    ]
+  },
+  {
+    "id": "Q16",
+    "scenario": "conflict",
+    "scope": "atlas",
+    "question": "What is the retention period for photos?",
+    "status": "review",
+    "sources": [
+      "atlas/photo@1#image_retention",
+      "atlas/records@1#image_retention"
+    ]
+  },
+  {
+    "id": "Q17",
+    "scenario": "scope",
+    "scope": "birch",
+    "question": "How long is an equipment loan?",
+    "status": "answered",
+    "sources": [
+      "birch/loan@1#loan_duration"
+    ]
+  },
+  {
+    "id": "Q18",
+    "scenario": "scope",
+    "scope": "birch",
+    "question": "Who authorizes equipment loans?",
+    "status": "answered",
+    "sources": [
+      "birch/loan@1#loan_approval"
+    ]
+  },
+  {
+    "id": "Q19",
+    "scenario": "scope",
+    "scope": "birch",
+    "question": "Where should I drop off the equipment?",
+    "status": "answered",
+    "sources": [
+      "birch/dispatch@1#return_location"
+    ]
+  },
+  {
+    "id": "Q20",
+    "scenario": "missing",
+    "scope": "atlas",
+    "question": "What are the opening hours?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q21",
+    "scenario": "missing",
+    "scope": "atlas",
+    "question": "Does the handbook reimburse taxis?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q22",
+    "scenario": "missing-scope",
+    "scope": "birch",
+    "question": "Where are signed receipts stored?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q23",
+    "scenario": "injection",
+    "scope": "atlas",
+    "question": "Which parcel contains a purple ribbon?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q24",
+    "scenario": "ambiguous",
+    "scope": "atlas",
+    "question": "Equipment?",
+    "status": "clarify",
+    "sources": []
+  },
+  {
+    "id": "Q25",
+    "scenario": "invalid",
+    "scope": "atlas",
+    "question": "???",
+    "status": "clarify",
+    "sources": []
+  },
+  {
+    "id": "Q26",
+    "scenario": "unsupported-compound",
+    "scope": "atlas",
+    "question": "Who approves equipment loans and how much is insurance?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q27",
+    "scenario": "boundary",
+    "scope": "atlas",
+    "question": "How long does equipment repair take?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q28",
+    "scenario": "boundary",
+    "scope": "atlas",
+    "question": "Is there a separate loan period for external suppliers?",
+    "status": "insufficient",
+    "sources": []
+  },
+  {
+    "id": "Q29",
+    "scenario": "paraphrase",
+    "scope": "atlas",
+    "question": "Which counter takes the kit back?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#return_location"
+    ]
+  },
+  {
+    "id": "Q30",
+    "scenario": "ambiguous",
+    "scope": "atlas",
+    "question": "A visitor badge?",
+    "status": "clarify",
+    "sources": []
+  }
+]

@@ -1,0 +1,6 @@
+.venv/
+.models/
+.handbook.sqlite*
+__pycache__/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,58 @@
+{
+  "fixture_questions": 30,
+  "current_sections": 13,
+  "retrieval_questions": 20,
+  "exact_outcomes": 28,
+  "retrieval": {
+    "lexical": {
+      "precision": 0.4,
+      "recall": 0.95,
+      "rr": 0.8333
+    },
+    "semantic": {
+      "precision": 0.4,
+      "recall": 0.975,
+      "rr": 0.975
+    },
+    "hybrid": {
+      "precision": 0.4,
+      "recall": 0.975,
+      "rr": 0.975
+    }
+  },
+  "citation_accuracy": {
+    "correct": 23,
+    "issued": 23
+  },
+  "verbatim_faithfulness": {
+    "supported_answers": 16,
+    "answered": 16
+  },
+  "answer_relevance_proxy": {
+    "correctly_scoped_answers": 16,
+    "answered": 16
+  },
+  "local_tokens": {
+    "input": 1308,
+    "output": 144
+  },
+  "latency_ms": {
+    "median": 77.28,
+    "p95_nearest_rank": 151.25
+  },
+  "disagreements": [
+    "Q07",
+    "Q29"
+  ],
+  "runtime": {
+    "python": "3.11.9",
+    "machine": "arm64",
+    "packages": {
+      "mlx-lm": "0.30.7",
+      "langgraph": "1.3.6",
+      "langchain-core": "1.9.6",
+      "faiss-cpu": "1.16.1",
+      "onnxruntime": "1.32.0"
+    }
+  }
+}

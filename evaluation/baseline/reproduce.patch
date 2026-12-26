@@ -1,0 +1,96 @@
+--- workflow.py
++++ workflow.py
+@@ -6,7 +6,7 @@
+ 
+ from langgraph.graph import END, START, StateGraph
+ from pydantic import BaseModel
+-from index_store import ScopeIndex, digest, terms
++from index_store import ScopeIndex, digest
+ 
+ 
+ class Citation(BaseModel):
+@@ -54,24 +54,6 @@
+     "badge_return": (r"badge|pass", r"return|hand in|leave"),
+     "packing_material": (r"fragile|object|pack", r"wrap|packing|material|protect"),
+ }
+-
+-
+-# Controlled English support boundary. An unknown qualifier can change the policy.
+-REQUEST_WORDS = set(
+-    """
+-a an the this that my me our your i we it who what which where how when can could may must
+-should do does is are was were be by at to of before after for from with on in and as
+-many much long early current last lasts takes take need one two per also
+-loan loans equipment borrow borrowing borrowed checkout check out length period duration day days
+-authorize authorizes authorise authorises authorized approval approve approves permission sign off
+-renew renewal extend extension deadline early notice advance request
+-gear kit return returns returning drop bring back off counter
+-inspection photo photos photographs images image pictures retention retain retained keep kept
+-delete deletion receipt receipts signed storage stored file files filed register
+-badge badges visitor visitors pass passes pickup pick up collect get obtain hand leave
+-packing pack wrap protect protects material fragile object objects
+-""".split()
+-)
+ 
+ 
+ def facets_for(question):
+@@ -143,7 +125,6 @@
+     facets: list
+     ranked: list
+     options: dict
+-    reviewed: list
+     result: dict
+     usage: dict
+     trace: list
+@@ -214,11 +195,6 @@
+                 if ambiguous
+                 else "No supported evidence for this question.",
+             )
+-        elif set(terms(q)) - REQUEST_WORDS:
+-            update["result"] = response(
+-                "insufficient",
+-                "The wording includes a condition outside the reviewed policy fields.",
+-            )
+         elif any(
+             not facets_for(part)
+             for part in re.split(
+@@ -249,7 +225,7 @@
+         return {"ranked": ranked, "options": options, "trace": trace}
+ 
+     def inspect(self, s):
+-        update = {"trace": s["trace"] + ["inspect"], "reviewed": []}
++        update = {"trace": s["trace"] + ["inspect"]}
+         choices = dict(s["options"])
+         for facet, docs in choices.items():
+             if not docs:
+@@ -289,7 +265,6 @@
+                             ticket,
+                         ),
+                     }
+-                update["reviewed"].append(facet)
+                 choices[facet] = [d for d in docs if d["key"] == selected]
+         return {**update, "options": choices}
+ 
+@@ -297,19 +272,14 @@
+         citations = []
+         usage = {"input": 0, "output": 0}
+         for facet, docs in s["options"].items():
+-            if facet in s["reviewed"]:
+-                citations.append(docs[0])
+-                continue
+             allowed_keys = {d["key"] for d in docs}
+             # Omit conflicting alternatives after human selection. One distractor exercises the verifier.
+             unrelated = [d for d in s["ranked"] if d["facet"] != facet]
+             context = [*docs[:2], *unrelated[:1]]
+             field = facet.replace("_", " ")
+-            clauses = re.split(r"\s+and\s+", s["question"], flags=re.I)
+-            clause = next(
+-                (part for part in clauses if facet in facets_for(part)), s["question"]
+-            )
+-            text, n, m = self.writer.write(field + ". " + clause, context)
++            text, n, m = self.writer.write(
++                s["question"] + " (Requested field: " + field + ")", context
++            )
+             usage["input"] += n
+             usage["output"] += m
+             matched = valid_quote(text, docs)

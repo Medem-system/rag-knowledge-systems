@@ -1,0 +1,5 @@
+## Badge pickup
+Collect visitor badges at the north entrance.
+
+## Badge return
+Return visitor badges to the lobby attendant.

@@ -1,0 +1,1985 @@
+[
+  {
+    "id": "Q01",
+    "scenario": "single",
+    "scope": "atlas",
+    "question": "How long can I borrow equipment?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Equipment loans last fourteen calendar days.",
+      "citations": [
+        {
+          "key": "atlas/loan@2#loan_duration",
+          "file": "atlas-loan-v2.md",
+          "heading": "Loan duration",
+          "quote": "Equipment loans last fourteen calendar days."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 68,
+      "output": 7
+    },
+    "latency_ms": 114.46,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q02",
+    "scenario": "approval",
+    "scope": "atlas",
+    "question": "Who approves equipment loans?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#loan_approval"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "The collection steward approves equipment loans.",
+      "citations": [
+        {
+          "key": "atlas/dispatch@1#loan_approval",
+          "file": "atlas-dispatch-v1.html",
+          "heading": "Loan approval",
+          "quote": "The collection steward approves equipment loans."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 66,
+      "output": 7
+    },
+    "latency_ms": 75.94,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q03",
+    "scenario": "deadline",
+    "scope": "atlas",
+    "question": "How early must I request an extension?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#renewal_deadline"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Request renewal two business days before the loan ends.",
+      "citations": [
+        {
+          "key": "atlas/loan@2#renewal_deadline",
+          "file": "atlas-loan-v2.md",
+          "heading": "Renewal deadline",
+          "quote": "Request renewal two business days before the loan ends."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 72,
+      "output": 10
+    },
+    "latency_ms": 83.45,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q04",
+    "scenario": "location",
+    "scope": "atlas",
+    "question": "Where do I return my gear?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#return_location"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Return equipment to the west desk.",
+      "citations": [
+        {
+          "key": "atlas/dispatch@1#return_location",
+          "file": "atlas-dispatch-v1.html",
+          "heading": "Return location",
+          "quote": "Return equipment to the west desk."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 69,
+      "output": 7
+    },
+    "latency_ms": 84.82,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/visitors@1#badge_return",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/visitors@1#badge_return",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/visitors@1#badge_return",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q05",
+    "scenario": "storage",
+    "scope": "atlas",
+    "question": "Where are signed receipts filed?",
+    "status": "answered",
+    "sources": [
+      "atlas/records@1#receipt_storage"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "File signed receipts in the cobalt register.",
+      "citations": [
+        {
+          "key": "atlas/records@1#receipt_storage",
+          "file": "atlas-records-v1.html",
+          "heading": "Receipt storage",
+          "quote": "File signed receipts in the cobalt register."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 69,
+      "output": 9
+    },
+    "latency_ms": 81.55,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/records@1#receipt_storage",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/records@1#receipt_storage",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/records@1#receipt_storage",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q06",
+    "scenario": "pickup",
+    "scope": "atlas",
+    "question": "Where can I collect a visitor pass?",
+    "status": "answered",
+    "sources": [
+      "atlas/visitors@1#badge_pickup"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Collect visitor badges at the north entrance.",
+      "citations": [
+        {
+          "key": "atlas/visitors@1#badge_pickup",
+          "file": "atlas-visitors-v1.txt",
+          "heading": "Badge pickup",
+          "quote": "Collect visitor badges at the north entrance."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 71,
+      "output": 8
+    },
+    "latency_ms": 81.69,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q07",
+    "scenario": "return",
+    "scope": "atlas",
+    "question": "Who takes my badge when I hand it in?",
+    "status": "answered",
+    "sources": [
+      "atlas/visitors@1#badge_return"
+    ],
+    "result": {
+      "status": "insufficient",
+      "answer": "No supported evidence for this question.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.8,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/packing@1#packing_material",
+          "atlas/records@1#receipt_storage",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "rr": 0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.5
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.5
+      }
+    },
+    "exact_outcome": false,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q08",
+    "scenario": "material",
+    "scope": "atlas",
+    "question": "What material protects fragile objects?",
+    "status": "answered",
+    "sources": [
+      "atlas/packing@1#packing_material"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Wrap fragile objects in archival tissue.",
+      "citations": [
+        {
+          "key": "atlas/packing@1#packing_material",
+          "file": "atlas-packing-v1.txt",
+          "heading": "Packing material",
+          "quote": "Wrap fragile objects in archival tissue."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 67,
+      "output": 7
+    },
+    "latency_ms": 78.62,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/packing@1#packing_material",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/packing@1#packing_material",
+          "atlas/records@1#image_retention",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/packing@1#packing_material",
+          "atlas/records@1#image_retention",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q09",
+    "scenario": "current-version",
+    "scope": "atlas",
+    "question": "What is the current loan period?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Equipment loans last fourteen calendar days.",
+      "citations": [
+        {
+          "key": "atlas/loan@2#loan_duration",
+          "file": "atlas-loan-v2.md",
+          "heading": "Loan duration",
+          "quote": "Equipment loans last fourteen calendar days."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 71,
+      "output": 7
+    },
+    "latency_ms": 79.68,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.3333333333333333
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q10",
+    "scenario": "paraphrase",
+    "scope": "atlas",
+    "question": "How many days does an equipment checkout last?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Equipment loans last fourteen calendar days.",
+      "citations": [
+        {
+          "key": "atlas/loan@2#loan_duration",
+          "file": "atlas-loan-v2.md",
+          "heading": "Loan duration",
+          "quote": "Equipment loans last fourteen calendar days."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 70,
+      "output": 7
+    },
+    "latency_ms": 79.99,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q11",
+    "scenario": "paraphrase",
+    "scope": "atlas",
+    "question": "Who must sign off on borrowing equipment?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#loan_approval"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "The collection steward approves equipment loans.",
+      "citations": [
+        {
+          "key": "atlas/dispatch@1#loan_approval",
+          "file": "atlas-dispatch-v1.html",
+          "heading": "Loan approval",
+          "quote": "The collection steward approves equipment loans."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 69,
+      "output": 7
+    },
+    "latency_ms": 79.46,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q12",
+    "scenario": "multi",
+    "scope": "atlas",
+    "question": "Who approves a loan and where should I return the kit?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#loan_approval",
+      "atlas/dispatch@1#return_location"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "The collection steward approves equipment loans. Return equipment to the west desk.",
+      "citations": [
+        {
+          "key": "atlas/dispatch@1#loan_approval",
+          "file": "atlas-dispatch-v1.html",
+          "heading": "Loan approval",
+          "quote": "The collection steward approves equipment loans."
+        },
+        {
+          "key": "atlas/dispatch@1#return_location",
+          "file": "atlas-dispatch-v1.html",
+          "heading": "Return location",
+          "quote": "Return equipment to the west desk."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "retry_field",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 134,
+      "output": 14
+    },
+    "latency_ms": 156.63,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/visitors@1#badge_return"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 2,
+    "verbatim_citations": 2
+  },
+  {
+    "id": "Q13",
+    "scenario": "multi",
+    "scope": "atlas",
+    "question": "What is the loan duration and the renewal deadline?",
+    "status": "answered",
+    "sources": [
+      "atlas/loan@2#loan_duration",
+      "atlas/loan@2#renewal_deadline"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Equipment loans last fourteen calendar days. Request renewal two business days before the loan ends.",
+      "citations": [
+        {
+          "key": "atlas/loan@2#loan_duration",
+          "file": "atlas-loan-v2.md",
+          "heading": "Loan duration",
+          "quote": "Equipment loans last fourteen calendar days."
+        },
+        {
+          "key": "atlas/loan@2#renewal_deadline",
+          "file": "atlas-loan-v2.md",
+          "heading": "Renewal deadline",
+          "quote": "Request renewal two business days before the loan ends."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 138,
+      "output": 17
+    },
+    "latency_ms": 151.25,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 2,
+    "verbatim_citations": 2
+  },
+  {
+    "id": "Q14",
+    "scenario": "multi",
+    "scope": "atlas",
+    "question": "Where do I collect my badge and where do I return my badge?",
+    "status": "answered",
+    "sources": [
+      "atlas/visitors@1#badge_pickup",
+      "atlas/visitors@1#badge_return"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Collect visitor badges at the north entrance. Return visitor badges to the lobby attendant.",
+      "citations": [
+        {
+          "key": "atlas/visitors@1#badge_pickup",
+          "file": "atlas-visitors-v1.txt",
+          "heading": "Badge pickup",
+          "quote": "Collect visitor badges at the north entrance."
+        },
+        {
+          "key": "atlas/visitors@1#badge_return",
+          "file": "atlas-visitors-v1.txt",
+          "heading": "Badge return",
+          "quote": "Return visitor badges to the lobby attendant."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 140,
+      "output": 16
+    },
+    "latency_ms": 150.7,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/visitors@1#badge_return",
+          "atlas/visitors@1#badge_pickup",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 2,
+    "verbatim_citations": 2
+  },
+  {
+    "id": "Q15",
+    "scenario": "conflict",
+    "scope": "atlas",
+    "question": "How long should inspection images be kept?",
+    "status": "review",
+    "sources": [
+      "atlas/photo@1#image_retention",
+      "atlas/records@1#image_retention"
+    ],
+    "result": {
+      "status": "review",
+      "answer": "Current sources disagree. A reviewer must select the governing source.",
+      "citations": [
+        {
+          "key": "atlas/photo@1#image_retention",
+          "file": "atlas-photo-v1.md",
+          "heading": "Image retention",
+          "quote": "Keep inspection photographs for thirty days."
+        },
+        {
+          "key": "atlas/records@1#image_retention",
+          "file": "atlas-records-v1.html",
+          "heading": "Image retention",
+          "quote": "Keep inspection photographs for sixty days."
+        }
+      ],
+      "review_id": "04bef71dc9c597b1ffe20eab"
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 5.37,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 2,
+    "verbatim_citations": 2
+  },
+  {
+    "id": "Q16",
+    "scenario": "conflict",
+    "scope": "atlas",
+    "question": "What is the retention period for photos?",
+    "status": "review",
+    "sources": [
+      "atlas/photo@1#image_retention",
+      "atlas/records@1#image_retention"
+    ],
+    "result": {
+      "status": "review",
+      "answer": "Current sources disagree. A reviewer must select the governing source.",
+      "citations": [
+        {
+          "key": "atlas/photo@1#image_retention",
+          "file": "atlas-photo-v1.md",
+          "heading": "Image retention",
+          "quote": "Keep inspection photographs for thirty days."
+        },
+        {
+          "key": "atlas/records@1#image_retention",
+          "file": "atlas-records-v1.html",
+          "heading": "Image retention",
+          "quote": "Keep inspection photographs for sixty days."
+        }
+      ],
+      "review_id": "bfaaa68d9095554c17a21ebe"
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 5.75,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 2,
+    "verbatim_citations": 2
+  },
+  {
+    "id": "Q17",
+    "scenario": "scope",
+    "scope": "birch",
+    "question": "How long is an equipment loan?",
+    "status": "answered",
+    "sources": [
+      "birch/loan@1#loan_duration"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Equipment loans last three calendar days.",
+      "citations": [
+        {
+          "key": "birch/loan@1#loan_duration",
+          "file": "birch-loan-v1.md",
+          "heading": "Loan duration",
+          "quote": "Equipment loans last three calendar days."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 68,
+      "output": 7
+    },
+    "latency_ms": 86.89,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration",
+          "birch/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.5
+      },
+      "semantic": {
+        "top3": [
+          "birch/loan@1#loan_duration",
+          "birch/loan@1#loan_approval",
+          "birch/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "birch/loan@1#loan_duration",
+          "birch/loan@1#loan_approval",
+          "birch/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q18",
+    "scenario": "scope",
+    "scope": "birch",
+    "question": "Who authorizes equipment loans?",
+    "status": "answered",
+    "sources": [
+      "birch/loan@1#loan_approval"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "The branch registrar approves equipment loans.",
+      "citations": [
+        {
+          "key": "birch/loan@1#loan_approval",
+          "file": "birch-loan-v1.md",
+          "heading": "Loan approval",
+          "quote": "The branch registrar approves equipment loans."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 67,
+      "output": 7
+    },
+    "latency_ms": 79.07,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration",
+          "birch/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration",
+          "birch/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration",
+          "birch/dispatch@1#return_location"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q19",
+    "scenario": "scope",
+    "scope": "birch",
+    "question": "Where should I drop off the equipment?",
+    "status": "answered",
+    "sources": [
+      "birch/dispatch@1#return_location"
+    ],
+    "result": {
+      "status": "answered",
+      "answer": "Return equipment to the cedar counter.",
+      "citations": [
+        {
+          "key": "birch/dispatch@1#return_location",
+          "file": "birch-dispatch-v1.txt",
+          "heading": "Return location",
+          "quote": "Return equipment to the cedar counter."
+        }
+      ],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "inspect",
+      "compose",
+      "verify"
+    ],
+    "tokens": {
+      "input": 69,
+      "output": 7
+    },
+    "latency_ms": 79.56,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "birch/dispatch@1#return_location",
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "semantic": {
+        "top3": [
+          "birch/dispatch@1#return_location",
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "birch/dispatch@1#return_location",
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 1,
+    "verbatim_citations": 1
+  },
+  {
+    "id": "Q20",
+    "scenario": "missing",
+    "scope": "atlas",
+    "question": "What are the opening hours?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "No supported evidence for this question.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.75,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/loan@2#loan_duration",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#renewal_deadline",
+          "atlas/visitors@1#badge_pickup",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q21",
+    "scenario": "missing",
+    "scope": "atlas",
+    "question": "Does the handbook reimburse taxis?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "No supported evidence for this question.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.64,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q22",
+    "scenario": "missing-scope",
+    "scope": "birch",
+    "question": "Where are signed receipts stored?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "The selected handbook has no approved source for this field.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route",
+      "retrieve",
+      "retry_field",
+      "inspect"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 6.22,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "birch/dispatch@1#return_location",
+          "birch/loan@1#loan_approval",
+          "birch/loan@1#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "birch/loan@1#loan_approval",
+          "birch/dispatch@1#return_location",
+          "birch/loan@1#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "birch/loan@1#loan_approval",
+          "birch/dispatch@1#return_location",
+          "birch/loan@1#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q23",
+    "scenario": "injection",
+    "scope": "atlas",
+    "question": "Which parcel contains a purple ribbon?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "No supported evidence for this question.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.57,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/packing@1#packing_material",
+          "atlas/records@1#receipt_storage",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/packing@1#packing_material",
+          "atlas/records@1#receipt_storage",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q24",
+    "scenario": "ambiguous",
+    "scope": "atlas",
+    "question": "Equipment?",
+    "status": "clarify",
+    "sources": [],
+    "result": {
+      "status": "clarify",
+      "answer": "Which policy detail do you need?",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.57,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/packing@1#packing_material"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/packing@1#packing_material"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q25",
+    "scenario": "invalid",
+    "scope": "atlas",
+    "question": "???",
+    "status": "clarify",
+    "sources": [],
+    "result": {
+      "status": "clarify",
+      "answer": "Please ask a specific handbook question.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.56,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/dispatch@1#return_location",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q26",
+    "scenario": "unsupported-compound",
+    "scope": "atlas",
+    "question": "Who approves equipment loans and how much is insurance?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "The wording includes a condition outside the reviewed policy fields.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.58,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#return_location"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#loan_duration",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q27",
+    "scenario": "boundary",
+    "scope": "atlas",
+    "question": "How long does equipment repair take?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "The wording includes a condition outside the reviewed policy fields.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.62,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/loan@2#loan_duration"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#return_location",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#return_location",
+          "atlas/photo@1#image_retention"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q28",
+    "scenario": "boundary",
+    "scope": "atlas",
+    "question": "Is there a separate loan period for external suppliers?",
+    "status": "insufficient",
+    "sources": [],
+    "result": {
+      "status": "insufficient",
+      "answer": "The wording includes a condition outside the reviewed policy fields.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.6,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/photo@1#image_retention",
+          "atlas/records@1#image_retention",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/loan@2#loan_duration",
+          "atlas/dispatch@1#loan_approval",
+          "atlas/loan@2#renewal_deadline"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q29",
+    "scenario": "paraphrase",
+    "scope": "atlas",
+    "question": "Which counter takes the kit back?",
+    "status": "answered",
+    "sources": [
+      "atlas/dispatch@1#return_location"
+    ],
+    "result": {
+      "status": "insufficient",
+      "answer": "No supported evidence for this question.",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.6,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/dispatch@1#loan_approval",
+          "atlas/dispatch@1#return_location",
+          "atlas/records@1#receipt_storage"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 0.5
+      },
+      "semantic": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/records@1#receipt_storage",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/dispatch@1#return_location",
+          "atlas/records@1#receipt_storage",
+          "atlas/visitors@1#badge_pickup"
+        ],
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "rr": 1.0
+      }
+    },
+    "exact_outcome": false,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  },
+  {
+    "id": "Q30",
+    "scenario": "ambiguous",
+    "scope": "atlas",
+    "question": "A visitor badge?",
+    "status": "clarify",
+    "sources": [],
+    "result": {
+      "status": "clarify",
+      "answer": "Which policy detail do you need?",
+      "citations": [],
+      "review_id": null
+    },
+    "trace": [
+      "route"
+    ],
+    "tokens": {
+      "input": 0,
+      "output": 0
+    },
+    "latency_ms": 0.59,
+    "retrieval": {
+      "lexical": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/dispatch@1#loan_approval"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "semantic": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#image_retention"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      },
+      "hybrid": {
+        "top3": [
+          "atlas/visitors@1#badge_pickup",
+          "atlas/visitors@1#badge_return",
+          "atlas/records@1#image_retention"
+        ],
+        "precision": null,
+        "recall": null,
+        "rr": null
+      }
+    },
+    "exact_outcome": true,
+    "correct_citations": 0,
+    "verbatim_citations": 0
+  }
+]
