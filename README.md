@@ -6,11 +6,13 @@
 # Intelligent Knowledge Systems
 ## RAG Architecture & AI Evaluation
 
-**Independent AI-assisted demonstration**
+**Elen Medem · Knowledge Architecture & LLM Evaluation**
+
+I defined three requirements for this handbook assistant. An answer must cite a passage that addresses the question. Conflicting policies go to a human reviewer. When the evidence is insufficient, the assistant abstains.
 
 An employee asks how long to keep inspection photographs. Two current handbook sections give different answers. This local assistant returns both passages and opens a review. For an ordinary question, it generates a cited answer from the current handbook for the selected branch.
 
-[Explore the recorded queries](docs/evidence-desk.html) · [Read the architecture](docs/architecture.md) · [Inspect evaluation results](docs/evaluation.md) · [Presentation (PDF)](https://cdn.jsdelivr.net/gh/Medem-system/rag-knowledge-systems@v1.1/presentation/Intelligent-Knowledge-Systems.pdf) · [Editable slides](presentation/Intelligent-Knowledge-Systems.pptx)
+[Explore the recorded queries](docs/evidence-desk.html) · [Read the architecture](docs/architecture.md) · [Inspect evaluation results](docs/evaluation.md) · [Presentation (PDF)](presentation/Intelligent-Knowledge-Systems.pdf) · [Editable slides](presentation/Intelligent-Knowledge-Systems.pptx)
 
 ![Recorded evidence desk showing a question, cited passages and the graph trace.](docs/evidence-desk.png)
 
@@ -46,9 +48,9 @@ The first answer quotes **fourteen calendar days** and identifies the section in
 - **Generation.** LangGraph routes requests to retrieval, review or local Qwen generation. Token-constrained decoding produces a source sentence or abstention. The verifier checks the selected policy field before assembling a structured answer.
 - **Evaluation.** Inspect the gold source IDs, per-question rankings, generated citations, graph path and model-token counts. [Questions](evaluation/questions.json) · [Raw traces](evaluation/run/traces.json) · [Test receipt](evaluation/test-run.txt)
 
-## Project ownership
+## Evaluation design and project ownership
 
-Elen commissioned a new synthetic-document demonstration, specified the required failure cases and reserved architecture and result acceptance for joint review. Codex selected and integrated the stack, implemented the system and ran the experiments. Independent owner acceptance on unseen questions remains pending. The [owner review sheet](docs/owner-review.md) records the remaining decisions. This is a new portfolio project. It contains no production records.
+I specified the failure cases, required measurable outcomes and reserved the architecture and acceptance rules for joint review. Codex selected and integrated the local stack, wrote the synthetic corpus and tests, diagnosed the scope error and recorded the runs. The revised development run matched **28/30** expected outcomes. **23/23 emitted citations** matched their expected source and text. **16 automated checks** passed. Independent owner evaluation on unseen questions remains open. [Evaluation and limits](docs/evaluation.md) · [Owner review sheet](docs/owner-review.md)
 
 [Model and dependency notices](docs/third-party.md)
 
