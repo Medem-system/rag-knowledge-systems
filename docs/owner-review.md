@@ -1,8 +1,8 @@
 # Owner decision record
 
-**Sponsor and intended reviewer:** Elen Medem. **Implementation and recorded test execution:** Codex. The owner's brief established the synthetic corpus, local execution, auditable citations, handling of insufficient evidence, measurable evaluation and private delivery. Detailed implementation choices below are candidate decisions pending owner review.
+**Sponsor and intended reviewer:** MEDEM. **Implementation and recorded test execution:** Codex. The owner's brief established the synthetic corpus, local execution, auditable citations, handling of insufficient evidence, measurable evaluation and private delivery. Detailed implementation choices below are candidate decisions pending owner review.
 
-| Checkpoint | Decision for Elen | Evidence to inspect | Status |
+| Checkpoint | Decision for MEDEM | Evidence to inspect | Status |
 | --- | --- | --- | --- |
 | Architecture | Is a bounded handbook assistant with extractive answers appropriate? Should conflicting approved sources be shown to the employee? | Compare Atlas and Birch on loan duration. Inspect Q15 and its two contradictory passages | Proposed |
 | Research method | Does exact source-set agreement capture what a useful employee response should do? | Compare Q27 before and after the repair, then read the two remaining misses | Proposed |

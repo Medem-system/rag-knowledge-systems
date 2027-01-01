@@ -20,7 +20,7 @@ article,aside{background:white;border-top:4px solid #376456;padding:22px;border-
 blockquote{margin:14px 0;padding-left:13px;border-left:3px solid #ba9855}code{font:13px/1.4 ui-monospace,monospace;overflow-wrap:anywhere}
 small{color:#4b6159}.status{color:#26644e;font-weight:750}.detail{margin-top:24px}details{margin-top:14px}ol{padding-left:22px}
 @media(max-width:700px){main{margin:24px auto}.grid{grid-template-columns:1fr;gap:12px}header span{max-width:45%;text-align:right}header span{font-size:12px}}</style>
-<header><img class="brand" alt="Elen Medem" src="data:image/png;base64,LOGO"><span>RAG architecture &amp; AI evaluation</span></header>
+<header><img class="brand" alt="MEDEM" src="data:image/png;base64,LOGO"><span>RAG architecture &amp; AI evaluation</span></header>
 <main><h1>Handbook evidence desk</h1><p class="intro">Explore a recorded query from the local model run. Compare its answer with the cited handbook section and the expected outcome.</p>
 <label for="question">Evaluation question</label><select id="question"></select>
 <div class="grid"><article><h2>System response</h2><span class="status" id="status"></span><p class="answer" id="answer"></p><div id="citations"></div></article>

@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/em-lockup.png">
-  <img src="docs/em-lockup-light.png" alt="Elen Medem" width="270">
+  <img src="docs/em-lockup-light.png" alt="MEDEM" width="270">
 </picture>
 
 # Intelligent Knowledge Systems
 ## RAG Architecture & AI Evaluation
 
-**Elen Medem · Knowledge Architecture & LLM Evaluation**
+**MEDEM · Knowledge Architecture & LLM Evaluation**
 
 I defined three requirements for this handbook assistant. An answer must cite a passage that addresses the question. Conflicting policies go to a human reviewer. When the evidence is insufficient, the assistant abstains.
 
@@ -54,4 +54,4 @@ I specified the failure cases, required measurable outcomes and reserved the arc
 
 [Model and dependency notices](docs/third-party.md)
 
-© 2026 Elen Medem. Original portfolio materials. Third-party components retain their respective licences.
+© 2026 MEDEM. Original portfolio materials. Third-party components retain their respective licences.
